@@ -194,6 +194,7 @@ export type RoutePath =
   | `/aljazeera/:language?/rss`
   | `/aljazeera/:language?/tag/:id`
   | `/allbrightlaw/`
+  | `/allenai/blog`
   | `/allpoetry/:order?`
   | `/ally/rail/:category?/:topic?`
   | `/alpinelinux/pkgs/:name/:routeParams?`
@@ -203,6 +204,7 @@ export type RoutePath =
   | `/alwayscontrol/news`
   | `/amazfitwatchfaces/:device/:sort/:searchParams?`
   | `/amazon/awsblogs/:locale?`
+  | `/amazon/blogs/:category?`
   | `/amazon/kindle/software-updates`
   | `/amd/newsroom/:category?/:language?`
   | `/amd/press-releases/:language?`
@@ -234,6 +236,7 @@ export type RoutePath =
   | `/apple/apps/update/:country/:id/:platform?`
   | `/apple/design`
   | `/apple/exchange_repair/:country?`
+  | `/apple/ml-research/:category?`
   | `/apple/newsroom`
   | `/apple/podcast/:id/:region?`
   | `/apple/security-releases/:language?`
@@ -650,6 +653,7 @@ export type RoutePath =
   | `/chongdiantou/`
   | `/chouti/:subject?`
   | `/chouti/top/:hour?`
+  | `/chrome/blog/:lang?`
   | `/chromium/project-zero-issues`
   | `/chsi/hotnews`
   | `/chsi/kydt`
@@ -1111,8 +1115,10 @@ export type RoutePath =
   | `/ele.me/open/announce`
   | `/elecfans/article/:atype`
   | `/elecfans/soft/:atype`
+  | `/electronicsforu/:category?`
   | `/eleduck/jobs`
   | `/eleduck/posts/:id?`
+  | `/elevenlabs/blog`
   | `/elpais/news`
   | `/elsevier/:journal`
   | `/elsevier/:journal/:issue`
@@ -1149,6 +1155,7 @@ export type RoutePath =
   | `/facebook/page/:id`
   | `/facebook/photos/:id`
   | `/facebook/reels/:id`
+  | `/facebook/search/:keyword`
   | `/famitsu/category/:category?`
   | `/fanbox/:creator`
   | `/fanfou/favorites/:uid`
@@ -1164,6 +1171,7 @@ export type RoutePath =
   | `/fantia/user/:id`
   | `/fantube/r18/creator/:identifier`
   | `/fanxinzhui/`
+  | `/fanxinzhui/episodelist/:id`
   | `/farcaster/user/:username`
   | `/farmatters/:locale?`
   | `/farmatters/:type/:id/:locale?`
@@ -1215,7 +1223,6 @@ export type RoutePath =
   | `/foresightnews/article`
   | `/foresightnews/column/:id`
   | `/foresightnews/news`
-  | `/foreverblog/feeds`
   | `/forklog/news`
   | `/fortnite/news/:options?`
   | `/fortunechina/:category?`
@@ -1249,7 +1256,6 @@ export type RoutePath =
   | `/furaffinity/user/:username`
   | `/furaffinity/watchers/:username`
   | `/furaffinity/watching/:username`
-  | `/futunn/`
   | `/futunn/live/:lang?`
   | `/futunn/main`
   | `/futunn/topic/:id`
@@ -1526,9 +1532,20 @@ export type RoutePath =
   | `/gov/sh/yjj/:path{.+}?`
   | `/gov/shaanxi/kjt/:id?`
   | `/gov/shanxi/rst/:category`
+  | `/gov/shenzhen/baoan/bajshej/:caty?`
+  | `/gov/shenzhen/dpxq/dpzfjsj/:caty?`
   | `/gov/shenzhen/hrss/szksy/:caty/:page?`
+  | `/gov/shenzhen/lg/lgzjj/:caty?`
+  | `/gov/shenzhen/szft/ftqjsj/:caty?`
+  | `/gov/shenzhen/szgm/gmzfhjsjcsgx/:caty?`
+  | `/gov/shenzhen/szlh/lhqzfhjsj/:caty?`
   | `/gov/shenzhen/szlh/zwfw/zffw/:caty`
+  | `/gov/shenzhen/szlhq/lhzfhjsj/:caty?`
+  | `/gov/shenzhen/szns/nsqzjj/:caty?`
+  | `/gov/shenzhen/szpsq/pszfbzzx/:caty?`
   | `/gov/shenzhen/xxgk/zfxxgj/:caty`
+  | `/gov/shenzhen/yantian/ytjsj/:caty?`
+  | `/gov/shenzhen/zjj/gkmlpt/:caty?`
   | `/gov/shenzhen/zjj/xxgk/:caty`
   | `/gov/shenzhen/zzb/:caty/:page?`
   | `/gov/sichuan/deyang/govpublicinfo/:countyName/:infoType?`
@@ -1629,6 +1646,9 @@ export type RoutePath =
   | `/hbsea/:id`
   | `/hbut/news/:type`
   | `/hbut/scs/:type`
+  | `/hckrnews/:filter?`
+  | `/hdmuseum/exhibition/:type`
+  | `/hdmuseum/news/:type`
   | `/hdu/auto/:type?`
   | `/hdu/cs`
   | `/hdu/cs/pg`
@@ -2139,6 +2159,7 @@ export type RoutePath =
   | `/linkresearcher/:params`
   | `/linovelib/novel/:id`
   | `/linovelib/volume/:id`
+  | `/liquidai/blog`
   | `/liquipedia/counterstrike/matches/:team`
   | `/liquipedia/dota2/matches/:id`
   | `/lit/jwc`
@@ -2166,6 +2187,7 @@ export type RoutePath =
   | `/lizhi/user/:id`
   | `/lkong/forum/:id?/:digest?`
   | `/lkong/thread/:id`
+  | `/lmsys/blog`
   | `/lmu/jobs`
   | `/lnmuseum/exhibition/temporary/:type?`
   | `/lnmuseum/information`
@@ -2233,6 +2255,7 @@ export type RoutePath =
   | `/malaysiakini/:lang/:category?`
   | `/maldita/updates/:category?`
   | `/mamibuy/:caty?`
+  | `/manager-dev/newsletter/:sort?`
   | `/mangadex/manga/:id/:lang?`
   | `/mangadex/mdlist/:id/:lang?`
   | `/mangadex/user/feed/follow/:lang?`
@@ -2356,6 +2379,7 @@ export type RoutePath =
   | `/mixi2/home`
   | `/mixi2/user/:name/:media?`
   | `/miyuki/news`
+  | `/modal/blog`
   | `/modb/topic/:id`
   | `/modelscope/community`
   | `/modelscope/datasets`
@@ -2408,6 +2432,8 @@ export type RoutePath =
   | `/nankai/jwc`
   | `/nankai/notice`
   | `/nankai/yzb/:type?`
+  | `/nanshanmuseum/consultIndex/:type`
+  | `/nanshanmuseum/exhibition/topicList/:type`
   | `/nasa/apod`
   | `/nasa/apod-cn`
   | `/nasa/apod-ncku`
@@ -2650,10 +2676,12 @@ export type RoutePath =
   | `/openai/news`
   | `/openai/research`
   | `/openalex/:journals/:type?/:ids?`
+  | `/openclaw/releases`
   | `/openrice/:lang/hongkong/explore/chart/:category`
   | `/openrice/:lang/hongkong/offers`
   | `/openrice/:lang/hongkong/promos`
   | `/openrice/:lang/hongkong/voting/top/:categoryKey`
+  | `/opensourceforu/:category?`
   | `/openwrt/releases/:brand/:model`
   | `/orcid/:id`
   | `/oreno3d/authors/:authorid/:sort/:pagelimit?`
@@ -2939,6 +2967,7 @@ export type RoutePath =
   | `/researchgate/publications/:id`
   | `/resetera/thread/:id`
   | `/resonac/products`
+  | `/restofworld/latest`
   | `/reuters/:category/:topic?`
   | `/reuters/investigates`
   | `/reuters/my-news`
@@ -2974,6 +3003,8 @@ export type RoutePath =
   | `/rule34video/latest`
   | `/rumble/c/:channel/:embed?`
   | `/runyeah/`
+  | `/ruralindiaonline/articles`
+  | `/ruralindiaonline/library/:section?`
   | `/rustcc/jobs`
   | `/rustcc/news`
   | `/ryo.lu/journal/:lang?`
@@ -3012,6 +3043,9 @@ export type RoutePath =
   | `/scnu/cs/match`
   | `/scnu/jw`
   | `/scnu/library`
+  | `/scnu/physics-school-announcements`
+  | `/scnu/physics-school-news`
+  | `/scnu/physics-school-research-news`
   | `/scnu/ss`
   | `/scnu/yjs`
   | `/scoop/apps/:query?`
@@ -3098,6 +3132,8 @@ export type RoutePath =
   | `/shanghaitech/sist/activity`
   | `/shanximuseum/exhibition/temporary/:type?`
   | `/shcstheatre/programs`
+  | `/sherwood/news`
+  | `/sherwood/snacks`
   | `/shiep/:type/:id?`
   | `/shisu/en/:section`
   | `/shisu/news/:section`
@@ -3132,6 +3168,7 @@ export type RoutePath =
   | `/sicau/jk/:gid/:typeId/:sortType/:token`
   | `/sicau/yan/:category?`
   | `/sicau/zsjy/:category?`
+  | `/sierra/blog`
   | `/sigsac/ccs/:year?`
   | `/simonsfoundation/articles`
   | `/simonsfoundation/recommend`
@@ -3247,6 +3284,8 @@ export type RoutePath =
   | `/sspu/jwc/:listId`
   | `/sspu/pe/:id?`
   | `/ssydt/article/:id?`
+  | `/stackoverflow/`
+  | `/stackoverflow/newsletter`
   | `/stanford/hazyresearch/blog`
   | `/startuplatte/:category?`
   | `/stbu/jsjxy`
@@ -3279,6 +3318,7 @@ export type RoutePath =
   | `/subhd/sub/:category?`
   | `/subhd/zu/:category?`
   | `/substack/subscribe/:user`
+  | `/supabase/blog`
   | `/supchina/`
   | `/supchina/podcasts`
   | `/supercell/:game/blog/:locale?`
@@ -3348,6 +3388,7 @@ export type RoutePath =
   | `/tctmd/conference-news`
   | `/teamblind/posts/:channel?`
   | `/techcrunch/category/:categoryId`
+  | `/techcrunch/home/:section?`
   | `/techcrunch/news`
   | `/techflowpost/`
   | `/techflowpost/express`
@@ -3397,6 +3438,7 @@ export type RoutePath =
   | `/theinitium/author/:type/:language?`
   | `/theinitium/channel/:type?/:language?`
   | `/theinitium/tags/:type/:language?`
+  | `/thelastboringslide/challenge`
   | `/themoviedb/:mediaType/:sheet/:lang?`
   | `/themoviedb/collection/:id/:lang?`
   | `/themoviedb/trending/:mediaType/:timeWindow/:lang?`
@@ -3462,12 +3504,14 @@ export type RoutePath =
   | `/tmtpost/new`
   | `/tmtpost/nictation`
   | `/toei/ridership`
+  | `/together/blog`
   | `/tokeninsight/blog/:lang?`
   | `/tokeninsight/bulletin/:lang?`
   | `/tokeninsight/report/:lang?`
   | `/tokyometro/ridership/:year?`
   | `/tokyu/ridership/:year?`
   | `/tongji/bks`
+  | `/tongji/cs`
   | `/tongji/gs`
   | `/tongji/sem/:type?`
   | `/tongji/sse/:type?`
@@ -3589,6 +3633,7 @@ export type RoutePath =
   | `/uraaka-joshi/`
   | `/uraaka-joshi/:id`
   | `/urbandictionary/random`
+  | `/uscc/research`
   | `/usenix/loginonline`
   | `/usenix/usenix-security-sympoium`
   | `/usepanda/feeds/:id`
@@ -3619,6 +3664,7 @@ export type RoutePath =
   | `/v2ex/topics/:type`
   | `/v2ex/xna`
   | `/v2rayshare/`
+  | `/valueresearchonline/knowledge-center/:section`
   | `/vb-audio/voicemeeter/changelog`
   | `/vcb-s/`
   | `/vcb-s/category/:cate`
@@ -3626,6 +3672,7 @@ export type RoutePath =
   | `/vertikal/latest`
   | `/vgnlab/`
   | `/vice/topic/:topic/:language?`
+  | `/videogameschronicle/latest`
   | `/vimeo/category/:category/:staffpicks?`
   | `/vimeo/channel/:channel`
   | `/vimeo/user/:username/:cat?`
