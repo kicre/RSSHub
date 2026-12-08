@@ -678,29 +678,6 @@
       }
     ]
   },
-  "dianping.com": {
-    "_name": "大众点评",
-    ".": [
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/dianping",
-        "source": [
-          "/member/:id"
-        ],
-        "target": "/dianping/dianping/user/:id"
-      }
-    ],
-    "m": [
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/dianping",
-        "source": [
-          "/userprofile/:id"
-        ],
-        "target": "/dianping/dianping/user/:id"
-      }
-    ]
-  },
   "dingshao.cn": {
     "_name": "盯梢",
     "www": [
@@ -1744,6 +1721,29 @@
           "/blog"
         ],
         "target": "/deltaio/blog"
+      }
+    ]
+  },
+  "dianping.com": {
+    "_name": "大众点评",
+    ".": [
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/dianping",
+        "source": [
+          "/member/:id"
+        ],
+        "target": "/dianping/dianping/user/:id"
+      }
+    ],
+    "m": [
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/dianping",
+        "source": [
+          "/userprofile/:id"
+        ],
+        "target": "/dianping/dianping/user/:id"
       }
     ]
   },
@@ -4649,6 +4649,27 @@
           "/subscriber-only"
         ],
         "target": "/newslaundry/subscriber-only"
+      }
+    ]
+  },
+  "nhentai.net": {
+    "_name": "nhentai",
+    ".": [
+      {
+        "title": "Filter",
+        "docs": "https://docs.rsshub.app/routes/nhentai",
+        "source": [
+          "/:key/:keyword"
+        ],
+        "target": "/nhentai/index/:key/:keyword"
+      },
+      {
+        "title": "Advanced Search",
+        "docs": "https://docs.rsshub.app/routes/nhentai",
+        "source": [
+          "/search/"
+        ],
+        "target": "/nhentai/search/:keyword/:mode?"
       }
     ]
   },
@@ -14013,20 +14034,6 @@
           "/"
         ],
         "target": "/bjtu/gs/:type?"
-      }
-    ]
-  },
-  "bjx.com.cn": {
-    "_name": "北极星电力网",
-    "huanbao": [
-      {
-        "title": "环保要闻",
-        "docs": "https://docs.rsshub.app/routes/bjx",
-        "source": [
-          "/yw",
-          "/"
-        ],
-        "target": "/bjx/huanbao"
       }
     ]
   },
@@ -24165,6 +24172,19 @@
           "/"
         ],
         "target": "/gq/news"
+      }
+    ]
+  },
+  "gq.com.tw": {
+    "_name": "GQ",
+    "www": [
+      {
+        "title": "台灣",
+        "docs": "https://docs.rsshub.app/routes/gq",
+        "source": [
+          "/:category/:subcategory"
+        ],
+        "target": "/gq/tw/:category/:subcategory?"
       }
     ]
   },
@@ -48645,6 +48665,17 @@
   },
   "tencent.com": {
     "_name": "腾讯",
+    "hunyuan": [
+      {
+        "title": "Hunyuan Research",
+        "docs": "https://docs.rsshub.app/routes/tencent",
+        "source": [
+          "/research",
+          "/blog"
+        ],
+        "target": "/tencent/hunyuan/research"
+      }
+    ],
     "cloud": [
       {
         "title": "开发者社区专栏",
@@ -53752,6 +53783,20 @@
           "/column/:column"
         ],
         "target": "/bjnews/column/:column"
+      }
+    ]
+  },
+  "bjx.com.cn": {
+    "_name": "北极星电力网",
+    "huanbao": [
+      {
+        "title": "环保要闻",
+        "docs": "https://docs.rsshub.app/routes/bjx",
+        "source": [
+          "/yw",
+          "/"
+        ],
+        "target": "/bjx/huanbao"
       }
     ]
   },
@@ -60758,27 +60803,6 @@
           "/papers"
         ],
         "target": "/nber/new"
-      }
-    ]
-  },
-  "nhentai.net": {
-    "_name": "nhentai",
-    ".": [
-      {
-        "title": "Filter",
-        "docs": "https://docs.rsshub.app/routes/nhentai",
-        "source": [
-          "/:key/:keyword"
-        ],
-        "target": "/nhentai/index/:key/:keyword"
-      },
-      {
-        "title": "Advanced Search",
-        "docs": "https://docs.rsshub.app/routes/nhentai",
-        "source": [
-          "/search/"
-        ],
-        "target": "/nhentai/search/:keyword/:mode?"
       }
     ]
   },

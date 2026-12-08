@@ -194,9 +194,6 @@
   "/dblp/:field": [
     "ytno1"
   ],
-  "/dianping/user/:id": [
-    "pseudoyu"
-  ],
   "/dingshao/share/:shortId": [
     "TonyRL"
   ],
@@ -562,6 +559,9 @@
   ],
   "/deltaio/blog": [
     "RengarLee"
+  ],
+  "/dianping/user/:id": [
+    "pseudoyu"
   ],
   "/dockerhub/build/:owner/:image/:tag?": [
     "HenryQW"
@@ -1488,6 +1488,16 @@
   ],
   "/newslaundry/subscriber-only": [
     "Rjnishant530"
+  ],
+  "/nhentai/index/:key/:keyword/:mode?": [
+    "MegrezZhu",
+    "hoilc",
+    "pseudoyu"
+  ],
+  "/nhentai/search/:keyword/:mode?": [
+    "MegrezZhu",
+    "hoilc",
+    "pseudoyu"
   ],
   "/odaily/newsflash": [
     "nczitzk"
@@ -2935,15 +2945,6 @@
   ],
   "/bjwxdxh/:type?": [
     "Misaka13514"
-  ],
-  "/bjx/fd/:type": [
-    "hualiong"
-  ],
-  "/bjx/huanbao": [
-    "zsimple"
-  ],
-  "/bjx/gf/:type": [
-    "Sxuet"
   ],
   "/blizzard/news-cn/:category?": [
     "zhangpeng2k"
@@ -4799,6 +4800,9 @@
   ],
   "/gq/news": [
     "IvanWng97"
+  ],
+  "/gq/tw/:category/:subcategory?": [
+    "johan456789"
   ],
   "/grainoil/:category/:id": [
     "nczitzk"
@@ -8438,6 +8442,9 @@
   "/tenant-shop/chintai/:pref?/:type?": [
     "pseudoyu"
   ],
+  "/tencent/hunyuan/research/:lang?": [
+    "ljh12138164"
+  ],
   "/tencent/pvp/newsindex/:type": [
     "Jeason0228",
     "HenryQW"
@@ -10214,6 +10221,15 @@
   "/bjnews/column/:column": [
     "dzx-dzx"
   ],
+  "/bjx/fd/:type": [
+    "hualiong"
+  ],
+  "/bjx/huanbao": [
+    "zsimple"
+  ],
+  "/bjx/gf/:type": [
+    "Sxuet"
+  ],
   "/bloomberg/authors/:id/:slug/:source?": [
     "josh",
     "pseudoyu"
@@ -11919,16 +11935,6 @@
   ],
   "/nciae/xsxx": [
     "SunShinenny"
-  ],
-  "/nhentai/index/:key/:keyword/:mode?": [
-    "MegrezZhu",
-    "hoilc",
-    "pseudoyu"
-  ],
-  "/nhentai/search/:keyword/:mode?": [
-    "MegrezZhu",
-    "hoilc",
-    "pseudoyu"
   ],
   "/nintendo/eshop/jp": [
     "HFO4"
